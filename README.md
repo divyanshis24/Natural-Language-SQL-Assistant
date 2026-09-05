@@ -26,8 +26,8 @@ No SQL knowledge needed â€” though you can peek at the generated queries if youâ
 1. Clone this repo:
 
    ```bash
-   git clone https://github.com/jai-verma21/NL2SQL-Assistant.git
-   cd NL2SQL-Assistant
+   git clone https://github.com/divyanshis24/Natural-Language-SQL-Assistant.git
+   cd Natural-Language-SQL-Assistant
    ```
 2. Open the notebook `nl2sqlkn.ipynb` in **Google Colab**.
 3. Install dependencies in the first cell:
